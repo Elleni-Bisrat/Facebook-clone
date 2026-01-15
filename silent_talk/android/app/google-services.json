@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1067775801794",
+    "project_id": "facebook-clone-af116",
+    "storage_bucket": "facebook-clone-af116.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067775801794:android:dfb88bc8202ab187437e5b",
+        "android_client_info": {
+          "package_name": "com.example.silent_talk"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1067775801794-97hnba5nnk7tepdsssq35i2fsrlqk71c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.silent_talk",
+            "certificate_hash": "366b9fd04911eca82e3d705c9f0f844540bbe688"
+          }
+        },
+        {
+          "client_id": "1067775801794-6li3vcovvm9494orbf4bjqd5rgt4k36h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCt4tQ1IPhipnG-Hwp1WbVgCkpGot5z4C4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1067775801794-6li3vcovvm9494orbf4bjqd5rgt4k36h.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1067775801794-o045tjkpm6f3behl5aebl0188re2hdvm.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.silentTalk"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
